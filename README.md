@@ -27,7 +27,7 @@ this will create a file called `kernel32_exports.json` with all exported functio
 ## requirements
 
 - windows x64
-- the dll must be in your system path or current directory
+- the dll must be in your system path to use "<name.dll>" format, if it's external provide the full path seperated with double \\ 
 - all dll dependencies must be available
 
 ## output format
